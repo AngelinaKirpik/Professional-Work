@@ -30,6 +30,8 @@ for i in range(len(contacts_list)):
 
 
 for i in range(len(contacts_list)):
+    if i == 0:
+        continue
     contact = contacts_list[i]
     if not contact[5]:
         continue
@@ -48,23 +50,24 @@ for i in range(len(contacts_list)):
         phone = '7' + phone[1:]
     elif len(phone) == 10:
         phone = '7' + phone
+    elif len(phone) == 11 and phone[0] == '7':
+        phone = phone
     else:
         continue
 
-formatted = f'+7({phone[1:4]})-{phone[4:7]}-{phone[7:9]}-{phone[9:11]}'
+    formatted = f'+7({phone[1:4]})-{phone[4:7]}-{phone[7:9]}-{phone[9:11]}'
 
-if extra:
-    formatted += f' доб.{extra}'
+    if extra:
+        formatted += f' доб.{extra}'
 
-contacts_list[i][5] = formatted
+    contacts_list[i][5] = formatted
 
 
 dupl_dict = {}
 for contact in contacts_list:
     lastname = contact[0]
     firstname = contact[1]
-    surname = contact[2]
-    keys = (lastname, firstname, surname)
+    keys = (lastname, firstname)
 
     if keys not in dupl_dict.keys():
         dupl_dict[keys] = contact
