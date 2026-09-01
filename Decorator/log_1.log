@@ -1,0 +1,25 @@
+ 
+                    Date and time of function call: 2026-09-01 11:05:10.106301
+                    Function name: hello_world
+                    Arguments: There are no arguments
+                    Return value: Hello World
+                    --------------------------------------------------
+             
+                    Date and time of function call: 2026-09-01 11:05:10.108771
+                    Function name: summator
+                    Arguments: args - (2, 2)
+                    Return value: 4
+                    --------------------------------------------------
+             
+                    Date and time of function call: 2026-09-01 11:05:10.110154
+                    Function name: div
+                    Arguments: args - (6, 2)
+                    Return value: 3.0
+                    --------------------------------------------------
+             
+                    Date and time of function call: 2026-09-01 11:05:10.111245
+                    Function name: summator
+                    Arguments: args - (4.3,), kwargs - {'b': 2.2}
+                    Return value: 6.5
+                    --------------------------------------------------
+            
